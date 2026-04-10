@@ -1,0 +1,23 @@
+# Signing
+keystore.properties
+keystore/
+
+# Gradle
+.gradle/
+build/
+local.properties
+
+# IDE
+.idea/
+*.iml
+
+# Desktop build
+desktop/build/
+desktop/dist/
+desktop/installer_output/
+desktop/__pycache__/
+desktop/*.spec
+
+# OS
+.DS_Store
+Thumbs.db
